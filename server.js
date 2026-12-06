@@ -28,7 +28,7 @@ const PORT = process.env.PORT || 3000;
         <a href="/admin">Admin panel</a>
          </body>
         </html>
-     </html>
+
 `);
 });
 
