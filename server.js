@@ -18,5 +18,5 @@ app.get("/api/status", (req, res) => {
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, "0.0.0.0", () => {
-  PRIME WATER server ${PORT} portda ishga tushdi
+  console.log('PRIME WATER server ishga tushdi');
 });
