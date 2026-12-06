@@ -18,7 +18,7 @@ app.get("/api/status", (req, res) => {
 });
 
 app.get("/", (req, res) => {
-  res.send(`
+  res.send( `
 <html lang="uz">
 <head>
   <meta charset="UTF-8">
