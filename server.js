@@ -15,8 +15,9 @@ app.get("/api/status", (req, res) => {
   });
 });
 
-const PORT = process.env.PORT || 3000;       app.get("/", (req, res) => {
-  res.send('
+const PORT = process.env.PORT || 3000;       
+  app.get("/", (req, res) => {
+    res.send(`
     <html>
       <head>
         <title>PRIME WATER</title>
@@ -26,8 +27,8 @@ const PORT = process.env.PORT || 3000;       app.get("/", (req, res) => {
         <h2>Xush kelibsiz!</h2>
         <a href="/admin">Admin panel</a>
       </body>
-    </html>
-     ');      
+        </html>
+     `);      
   );
 });
 
