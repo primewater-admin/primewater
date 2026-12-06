@@ -30,7 +30,7 @@ app.get("/", (req, res) => {
   <h2>Xush kelibsiz!</h2>
   <a href="/admin">Admin panel</a>
 </body>
-</html>);
+</html>`);
 });
 
 app.listen(PORT, "0.0.0.0", () => {
