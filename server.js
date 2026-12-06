@@ -32,7 +32,21 @@ app.get("/", (req, res) => {
 </body>
 </html>`);
 });
-
+app.get("/admin", (req, res) => {
+  res.send(
+    <html lang="uz">
+      <head>
+        <meta charset="UTF-8">
+        <title>PRIME WATER Admin</title>
+      </head>
+      <body style="font-family:Arial;text-align:center">
+        <h1>PRIME WATER</h1>
+        <h2>Admin panel</h2>
+        <p>Xush kelibsiz!</p>
+      </body>
+    </html>
+  );
+});
 app.listen(PORT, "0.0.0.0", () => {
   console.log("PRIME WATER server ishga tushdi");
 });
