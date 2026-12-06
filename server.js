@@ -26,10 +26,10 @@ const PORT = process.env.PORT || 3000;
         <h1>PRIME WATER</h1>
         <h2>Xush kelibsiz!</h2>
         <a href="/admin">Admin panel</a>
-      </body>
+         </body>
         </html>
-     `);      
-  );
+     </html>
+`);
 });
 
 app.listen(PORT, "0.0.0.0", () => {
