@@ -44,8 +44,8 @@ app.get("/admin", (req, res) => {
         <h2>Admin panel</h2>
         <p>Xush kelibsiz!</p>
       </body>
-    </html>
- ` );
+     </html>`);
+ `);
 });
 app.listen(PORT, "0.0.0.0", () => {
   console.log("PRIME WATER server ishga tushdi");
