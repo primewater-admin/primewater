@@ -33,7 +33,7 @@ app.get("/", (req, res) => {
 </html>`);
 });
 app.get("/admin", (req, res) => {
-  res.send(
+  res.send( `
     <html lang="uz">
       <head>
         <meta charset="UTF-8">
