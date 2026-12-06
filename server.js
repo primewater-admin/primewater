@@ -16,7 +16,7 @@ app.get("/api/status", (req, res) => {
 });
 
 app.get("/", (req, res) => {
-  res.send(
+  res.send(`
     <!DOCTYPE html>
     <html lang="uz">
     <head>
@@ -31,7 +31,7 @@ app.get("/", (req, res) => {
       <p>Server ishlayapti</p>
     </body>
     </html>
-  );
+ ` );
 });
 
 app.listen(PORT, "0.0.0.0", () => {
