@@ -258,8 +258,15 @@ async function addOrder() {
   } catch(e) { alert(e.message); }
 }
 async function finishOrder(id) {
-  try { await api("/api/admin/orders/"+id,{method:"PATCH",body:JSON.stringify({status:"Bajarildi"})});loadData(); }
-  catch(e){alert(e.message);}
+  try {
+    await api("/api/admin/orders/" + id, {
+      method: "PATCH",
+      body: JSON.stringify({ status: "Bajarildi" })
+    });
+    loadData();
+  } catch (e) {
+    alert(e.message);
+  }
 }
 async function addPayment() {
   try {
